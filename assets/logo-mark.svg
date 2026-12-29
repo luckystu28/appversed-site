@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="app-versed-logo-title">
+  <title id="app-versed-logo-title">App Versed</title>
+  <defs>
+    <clipPath id="app-versed-triangle-clip" clipPathUnits="userSpaceOnUse">
+      <polygon points="256,74 58,424 454,424"/>
+    </clipPath>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#FFFFFF"/>
+  <polygon points="256,74 58,424 454,424" fill="#18152C"/>
+  <polygon points="153.04,256 213.04,256 256,326.097902 298.96,256 358.96,256 256,424" fill="#FA7A62" clip-path="url(#app-versed-triangle-clip)"/>
+</svg>
