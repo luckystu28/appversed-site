@@ -23,7 +23,7 @@
 <div class="hero-shell privacy-hero">
 <p class="eyebrow">Your privacy</p>
 <h1>Radio Atlas Privacy Policy</h1>
-<p class="updated">Last updated: December 30, 2026</p>
+<p class="updated">Last updated: December 31, 2026</p>
 </div>
 <article class="policy glass">
 <p>Radio Atlas, developed by App Versed, is an offline-first app for exploring US radio frequencies. This policy explains how the app handles information on your device and the network requests it makes to display maps and update the frequency catalog.</p>
@@ -41,11 +41,9 @@
 <p>Strict Offline Mode is off by default. When it is off and you browse a map or download map tiles for an offline pack, Radio Atlas uses HTTPS to retrieve any requested map tiles that are not already cached:</p>
 <ul>
 <li><strong>USGS National Map</strong> (<code>basemap.nationalmap.gov</code>) provides Topo maps and the map tiles downloaded with offline packs.</li>
-<li><strong>Esri ArcGIS</strong> (<code>server.arcgisonline.com</code>) provides Street, Dark, and Satellite maps.</li>
 </ul>
 <p>These are standard HTTP(S) tile requests. The map provider receives your IP address, the tile coordinates (zoom level and the map grid position), the Radio Atlas User-Agent (<code>RadioAtlas/1.1 (com.radioatlas.radio_atlas)</code>), and other standard request information. Radio Atlas does not attach your GPS coordinates or any account identifier to these requests. However, the requested tile area, together with your IP address, can indicate which geographic area you are viewing, including the area around your location if you have centered the map on it.</p>
-<p>The developer does not receive these requests. USGS and Esri handle them under their own policies: <a href="https://www.usgs.gov/office-of-the-director/privacy-policies" rel="noreferrer">USGS website policies</a> and <a href="https://www.esri.com/en-us/privacy/overview" rel="noreferrer">Esri privacy policy</a>. Downloaded tiles are cached on your device so they can be shown again without another request.</p>
-<p>If an Esri tile is unavailable, the app may request the corresponding USGS Topo tile instead.</p>
+<p>The developer does not receive these requests. USGS handles them under its own policies: <a href="https://www.usgs.gov/office-of-the-director/privacy-policies" rel="noreferrer">USGS website policies</a>. Downloaded tiles are cached on your device so they can be shown again without another request.</p>
 <h2>Catalog updates</h2>
 <p>Starting with Radio Atlas 1.4.0, when Strict Offline Mode is off, the app automatically contacts GitHub over HTTPS at startup to check for a newer frequency catalog. You can also run this check manually from Settings. If a newer catalog is available, the app downloads it from GitHub, verifies its checksum, and stores it on your device. The update keeps your favorites and imported records.</p>
 <p>GitHub and the download servers it redirects to receive your IP address and standard request information, such as the requested file and User-Agent. These requests do not attach your GPS coordinates, favorites, imported records, or any account identifier. The developer does not receive these requests. GitHub handles them under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer">GitHub Privacy Statement</a>. If the update check or download fails, the app continues to use the catalog already on your device.</p>
